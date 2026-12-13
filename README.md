@@ -57,7 +57,7 @@ Seven entity categories were configured in Label Studio.
 | Label | Description | Example |
 |---|---|---|
 | DATE | Dates mentioned in the text | 15 March 2026 |
-| LOCATION | Cities, countries and geographical locations | Ibadan, Nigeria |
+| LOCATION | Cities, countries and geographical locations |  Nigeria |
 | TIME | Time references | 10:00 AM |
 | ORGANIZATION | Companies, institutions and agencies | University of Ibadan |
 | PERSON | Names and titles of individuals | Professor Adewale Oladipo |
